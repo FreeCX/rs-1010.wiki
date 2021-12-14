@@ -29,7 +29,7 @@ times = 00:09:10,00:11:30,00:05:42
 - `fps` — game fps (default: __60__)
 - `username` — default username (_used with_ __ask\_username__; default: __user__)
 - `ask_username` — need to ask username to add in leaderboard or take name from previous param (__true__|__false__; default: __true__)
-- `state` — current game state (for details see `src/save.rs`)
+- `state` — current game state (__[a-zA-Z0-9+~]{36}__; for details see `src/save.rs`)
 
 ### Example
 ```ini
@@ -41,6 +41,7 @@ alpha = 150
 fps = 60
 username = user
 ask_username = true
+state = abMGcdHkh4abKK2abWBaaaaq4aaaaaaaaanG
 ```
 
 ## `audio` or __Game audio section__
